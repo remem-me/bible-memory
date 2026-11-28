@@ -35,7 +35,7 @@ The Amazon reviewer's collection "Meditate on (ESV)" (436663845892087) was unlis
 
 ## Keeping the accounts usable
 
-- A review in a conversation writes nothing back, so the Due box stays full.
+- A review in a conversation saves its answers, as the app does: a remembered verse leaves the Due box for the Known box. After a test review, restore the Due box from the backup files.
 - The Known verses fall due between 2027-02-06 and 2027-02-10, 128 days after their last review. To keep the boxes as they are after that, delete the verses and import the CSV files again with newer review dates.
 - Reviewers may add, edit or delete verses while testing. Deleted verses are in the waste bin at web.remem.me; restore the rest from the backup files.
 
@@ -49,11 +49,11 @@ Paste this into Claude's "Test & launch" step and into ChatGPT's "Review details
 >
 > **What to try.**
 > 1. "Help me memorize Philippians 4:6-7." adds the verse to the New box.
-> 2. "Quiz me on the Bible verses that are due today." starts a review, one verse at a time. Nothing is written back, so the review can be repeated.
+> 2. "Quiz me on the Bible verses that are due today." starts a review, one verse at a time. Each answer is saved as in the app: a remembered verse moves to the Known box, and "undo" takes back only the last answer. When the Due box is empty, review the Known box ("Quiz me on my known verses."): that is practice and saves nothing, so it can be repeated.
 > 3. "What is today's Bible reading?" returns today's passages from a one-year reading plan.
 > 4. "Find a collection of Bible verses about peace that I can memorize." searches the public library.
 > 5. "Add the note "Learned for Sunday school" to my verse John 3:16." edits one of the user's verses.
 >
-> **Limits.** An assistant can send at most 30 requests to change something within five minutes (adding or changing many cards at once counts as one) and add or change 300 cards per day; reading is not limited. Each account also has a storage limit. Deleted verses go to the waste bin at https://web.remem.me, where they can be restored.
+> **Limits.** An assistant can send at most 30 requests to change something within five minutes (adding or changing many cards at once counts as one) and add or change 300 cards per day; reading and review answers are not limited. Each account also has a storage limit. Deleted verses go to the waste bin at https://web.remem.me, where they can be restored.
 >
 > **Help.** support@remem.me

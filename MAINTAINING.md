@@ -25,7 +25,7 @@ The repository root is also the Claude plugin's folder, so everything committed 
 
 ## Updating
 
-- **Tools** come from the server. Both stores rescan it, so a tool change needs a deploy of rm_replication, not a new ZIP. When a tool changes the way the skill describes, update [`SKILL.md`](skills/bible-memory/SKILL.md) too.
+- **Tools** come from the server. Claude's directory rescans it, so there a tool change needs only a deploy of rm_replication. ChatGPT keeps the tool names, descriptions and schemas of the last submitted version: a new or changed tool also needs a new ZIP version, uploaded after the deploy (server#176: record_review and undo in 1.0.3), and until it is approved ChatGPT users keep the old tools. When a tool changes the way the skill describes, update [`SKILL.md`](skills/bible-memory/SKILL.md) too.
 - **Skill and Claude plugin:** edit the files, raise `version` in `.claude-plugin/plugin.json` and run `claude plugin validate .`. Anthropic's directory follows `master` and scans each new commit; skills.sh and Hermes read the repository too. ClawHub keeps its own copy: after `clawhub login`, run `clawhub skill publish ./skills/bible-memory` again.
 - **App words:** `references/vocabulary.md` copies the app's strings `Box.new`, `Box.due`, `Box.known`, `Flashcard.remembered`, `Flashcard.forgotten`, `Tags.title`, `Collections.title`, `Subscription.subscribe` and `Bin.title` from the app's language files in rm_app. Copy them again when the app changes them or gains a language.
 - **Registry entry:** raise `version` in `server.json`, then `mcp-publisher login dns --domain remem.me --private-key <key>` and `mcp-publisher publish`. The key belongs to the `v=MCPv1` TXT record on remem.me; the login lasts five minutes.
