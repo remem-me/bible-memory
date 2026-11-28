@@ -15,7 +15,7 @@ One listing for both stores, for the personal server `https://auth.remem.me/mcp`
 | Name | Remember Me – Bible Memory | ChatGPT 30, Claude 100 |
 | Subtitle (ChatGPT) | Memorize Bible verses | 30 |
 | One-liner (Claude) | Memorize Bible verses with spaced repetition: add a verse you just read, get quizzed on the ones that are due, and follow a daily Bible reading plan. | 200 |
-| Description | `longDescription` in plugin.json (1,768 characters) | ChatGPT 4,000, Claude 2,000 |
+| Description | `longDescription` in plugin.json (1,935 characters) | ChatGPT 4,000, Claude 2,000 |
 | Publisher | Claude: Poimena. ChatGPT: Peter Schaffluetzel, the verified individual, as Poimena's representative | |
 | Website | https://www.remem.me/ | |
 | Documentation | https://www.remem.me/docs/mcp/ | |
@@ -45,9 +45,9 @@ ChatGPT takes up to three (`defaultPrompt`), Claude wants at least three:
 Requirements: any paid Claude plan; every tool with a `title` and `readOnlyHint` or `destructiveHint` (done in server#169).
 
 1. **Connection.** Universal URL: `https://auth.remem.me/mcp`.
-2. **Tools.** 18 tools sync from the server.
+2. **Tools.** 20 tools sync from the server.
    - Read-only (10): browse_collections, get_collection_detail, get_collection_metrics, get_daily_reading, list_accounts, list_verses, get_verse, search_verses, find_existing_verses, get_review_queue.
-   - Write (8): add_verse, add_verses, create_collection, update_collection, update_verse, update_verses, delete_verse, delete_collection.
+   - Write (10): add_verse, add_verses, create_collection, update_collection, update_verse, update_verses, delete_verse, delete_collection, record_review, undo.
    - If the portal flags a tool, fix it on the server and deploy before submitting.
 3. **Listing.** Name, one-liner and description from above. Categories: choose from the portal's list; Education first, then Lifestyle or Productivity if offered. Documentation, privacy policy, support contact and icon from above. URL slug: `remember-me-bible-memory`. **The slug can't be changed once published.**
 4. **Use cases.**
@@ -60,6 +60,8 @@ Requirements: any paid Claude plan; every tool with a `title` and `readOnlyHint`
 8. **Test & launch.** Paste the reviewer instructions from [reviewer-accounts.md](reviewer-accounts.md#instructions-for-the-reviewers) with the Anthropic account, and enter its password in the private field. Confirm that every tool has been run as a custom connector in Claude (see [test-prompts.md](test-prompts.md#every-tool-once)).
 9. **Compliance.** Seven acknowledgments. What applies to us: no financial transactions, no AI media generation, no collection of conversation data (we never receive the conversation), public documentation at https://www.remem.me/docs/mcp/.
 10. **Review and submit.** Fix any quality warnings first; they go to the review team with the submission.
+
+The published listing's description is edited in the portal: when `longDescription` changes (1.0.3: reviews are saved, with undo), copy it there after the server deploy.
 
 After submitting: status and feedback at claude.ai/directory/manage. Escalations: mcp-review@anthropic.com.
 
