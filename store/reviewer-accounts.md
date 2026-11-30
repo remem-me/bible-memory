@@ -20,9 +20,9 @@ Below, `<Store>` is `Anthropic`, `OpenAI` or `Meta`.
 2. **Verse accounts.** The activation creates a first verse account named after the address (`anthropic` or `openai`).
    - Rename that one to `<Store> Review English`, with English as the language of the verses and of the references. It has to be the first account: the daily reading uses the oldest account's language. Its translation is the one of the last verse added in the app, or NIV for English when none has been added there (the CSV import doesn't set it).
    - Add a second one, `<Store> Review Deutsch`, with German as the language of the verses and of the references.
-3. **Import the verses** in the mobile app; the web app can't import files. Copy the files to the phone (on Android, into a folder other than Download). In each verse account, open the file menu in the visibility bar on the right and choose "Import from file":
-   - [reviewer-en.csv](reviewer-en.csv) into the English account: 4 New, 4 Due, 4 Known; labels Peace, Trust, Hope, Gospel and God's Word.
-   - [reviewer-de.csv](reviewer-de.csv) into the German account: 3 New, 3 Due, 3 Known; labels Frieden, Vertrauen, Evangelium and Gottes Wort.
+3. **Import the verses** in the mobile app; the web app can't import files. Save the two lists under [Reviewer verses](#reviewer-verses) as `reviewer-en.csv` and `reviewer-de.csv` (UTF-8) and copy them to the phone (on Android, into a folder other than Download). In each verse account, open the file menu in the visibility bar on the right and choose "Import from file":
+   - `reviewer-en.csv` into the English account: 4 New, 4 Due, 4 Known; labels Peace, Trust, Hope, Gospel and God's Word.
+   - `reviewer-de.csv` into the German account: 3 New, 3 Due, 3 Known; labels Frieden, Vertrauen, Evangelium and Gottes Wort.
 4. **Check.** The English account shows 4 / 4 / 4 and the German one 3 / 3 / 3 in New / Due / Known. Asked in Claude for "my accounts", `list_accounts` returns exactly these two.
 5. **Publish one collection, kept out of Discover.** Publish the English account's label "Peace" as a collection in the app, with the description "Four verses about peace to memorize." The released app has no switch for Discover yet (app#661), so the collection shows there until you hide it. Hide it right away:
    1. Add `https://auth.remem.me/mcp` to Claude as a connector and sign in as the reviewer.
@@ -57,3 +57,40 @@ Paste this into Claude's "Test & launch" step and into ChatGPT's "Review details
 > **Limits.** An assistant can send at most 30 requests to change something within five minutes (adding or changing many cards at once counts as one) and add or change 300 cards per day; reading and review answers are not limited. Each account also has a storage limit. Deleted verses go to the waste bin at https://web.remem.me, where they can be restored.
 >
 > **Help.** support@remem.me
+
+## Reviewer verses
+
+The lists are kept here rather than as `.csv` files: Anthropic's plugin directory refuses `.csv` files from organizations it hasn't Verified.
+
+`reviewer-en.csv`:
+
+```csv
+Reference,Passage,Source,Topic,Commit date,Review date,Level,Labels,Image URL,Note
+Isaiah 26:3,"You will keep whoever's mind is steadfast in perfect peace, because he trusts in you.",WEB,,,,,Peace,,
+Matthew 11:28,"Come to me, all you who labor and are heavily burdened, and I will give you rest.",WEB,,,,,Peace,,
+Psalm 46:10,"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.",WEB,,,,,Peace,,
+Romans 15:13,"Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",WEB,,,,,Hope,,Pray this for the small group.
+John 3:16,"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",WEB,God's love,2026-08-03,2026-09-20,3,Gospel,,
+Psalm 119:105,"Your word is a lamp to my feet, and a light for my path.",WEB,,2026-08-17,2026-09-28,2,God's Word,,
+Proverbs 3:5-6,"Trust in Yahweh with all your heart, and don't lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",WEB,,2026-07-06,2026-09-14,4,Trust,,
+Romans 8:28,"We know that all things work together for good for those who love God, for those who are called according to his purpose.",WEB,,2026-09-07,2026-10-01,1,Trust,,
+Psalm 23:1,"Yahweh is my shepherd; I shall lack nothing.",WEB,,2026-04-06,2026-10-01,8,Trust,,
+John 14:27,"Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don't let your heart be troubled, neither let it be fearful.",WEB,,2026-05-04,2026-10-02,8,Peace,,
+Joshua 1:9,"Haven't I commanded you? Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.",WEB,,2026-05-18,2026-10-03,8,Trust,,Memory verse from the youth camp.
+Philippians 4:13,"I can do all things through Christ who strengthens me.",WEB,,2026-06-01,2026-10-05,8,Trust,,
+```
+
+`reviewer-de.csv`:
+
+```csv
+Reference,Passage,Source,Topic,Commit date,Review date,Level,Labels,Image URL,Note
+"Jesaja 26,3","Du erhältst stets Frieden nach gewisser Zusage; denn man verläßt sich auf dich.",LUT12,,,,,Frieden,,
+"Matthäus 11,28","Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken.",LUT12,,,,,Frieden,,
+"Psalm 46,11","Seid stille und erkennet, daß ich Gott bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.",LUT12,,,,,Frieden,,
+"Johannes 3,16","Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",LUT12,Gottes Liebe,2026-08-03,2026-09-20,3,Evangelium,,
+"Psalm 119,105",Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.,LUT12,,2026-08-17,2026-09-28,2,Gottes Wort,,
+"Römer 8,28","Wir wissen aber, daß denen, die Gott lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind.",LUT12,,2026-09-07,2026-10-01,1,Vertrauen,,
+"Psalm 23,1",Der HERR ist mein Hirte; mir wird nichts mangeln.,LUT12,,2026-04-06,2026-10-01,8,Vertrauen,,
+"Johannes 14,27","Den Frieden lasse ich euch, meinen Frieden gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht.",LUT12,,2026-05-04,2026-10-02,8,Frieden,,
+"Josua 1,9","Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst.",LUT12,,2026-05-18,2026-10-03,8,Vertrauen,,
+```

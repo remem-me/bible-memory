@@ -16,12 +16,10 @@ The connection itself is the MCP server at `https://auth.remem.me/mcp` in [rm_re
 | [assets](assets) | Logo (512 px) and composer icon (192 px), both the app icon. |
 | [`store/listing.md`](store/listing.md) | Listing texts, and the answers for each step of Claude's and ChatGPT's portals. |
 | [`store/test-prompts.md`](store/test-prompts.md) | Test prompts in seven languages, with a column per assistant for the results. |
-| [`store/reviewer-accounts.md`](store/reviewer-accounts.md) | How the reviewer accounts are set up, and the instructions for the reviewers. |
-| [`store/reviewer-en.csv`](store/reviewer-en.csv), [`store/reviewer-de.csv`](store/reviewer-de.csv) | The reviewer accounts' verses, to import or restore. |
+| [`store/reviewer-accounts.md`](store/reviewer-accounts.md) | How the reviewer accounts are set up, the instructions for the reviewers, and the reviewer accounts' verses to import or restore. |
 | [`store/demo-video.md`](store/demo-video.md) | Shot list for the video ChatGPT's review asks for. |
-| [`scripts/build-zip.sh`](scripts/build-zip.sh) | Checks the portal's limits and builds `dist/remember-me-<version>.zip` for OpenAI. |
 
-The repository root is also the Claude plugin's folder, so everything committed here is installed with the plugin and scanned by Anthropic's directory. Keep build output (`dist/`) and system files (`.DS_Store`) out of git, keep every file under 256 KiB, add no other binary files than images, and refer to images by Markdown links, not by paths in backticks; the directory holds a version for a reviewer otherwise.
+The repository root is also the Claude plugin's folder, so everything committed here is installed with the plugin and scanned by Anthropic's directory. Keep build output (`dist/`) and system files (`.DS_Store`) out of git, keep every file under 256 KiB, and refer to images by Markdown links, not by paths in backticks; the directory holds a version for a reviewer otherwise. Commit only Markdown, JSON, YAML, text and PNG or JPEG images: the directory refuses every other file type, scripts and files starting with `#!` from organizations it hasn't Verified, and there is no way to apply for that yet (1.0.12 was refused for two `.csv` files and a `.sh` script).
 
 ## Updating
 
@@ -29,6 +27,18 @@ The repository root is also the Claude plugin's folder, so everything committed 
 - **Skill and Claude plugin:** edit the files, raise `version` in `.claude-plugin/plugin.json` and run `claude plugin validate .`. Anthropic's directory follows `master` and scans each new commit; skills.sh and Hermes read the repository too. ClawHub keeps its own copy: after `clawhub login`, run `clawhub skill publish ./skills/bible-memory` again.
 - **App words:** `references/vocabulary.md` copies the app's strings `Box.new`, `Box.due`, `Box.known`, `Flashcard.remembered`, `Flashcard.forgotten`, `Tags.title`, `Collections.title`, `Subscription.subscribe`, `Bin.title`, `Streak.day.continued` and `Streak.day.first` from the app's language files in rm_app. Copy them again when the app changes them or gains a language.
 - **Registry entry:** raise `version` in `server.json`, then `mcp-publisher login dns --domain remem.me --private-key <key>` and `mcp-publisher publish`. The key belongs to the `v=MCPv1` TXT record on remem.me; the login lasts five minutes.
-- **Listing texts, icons and test cases** for ChatGPT live in `plugin.json`. Change them there, raise `version`, run `scripts/build-zip.sh` and upload the ZIP. Keep `store/listing.md` in step; Claude's connector texts are edited in its portal.
+- **Listing texts, icons and test cases** for ChatGPT live in `plugin.json`. Change them there, raise `version`, build the ZIP as below and upload it. Keep `store/listing.md` in step; Claude's connector texts are edited in its portal.
+
+## Building the ChatGPT ZIP
+
+The ZIP holds only the package: `plugin.json`, `mcp.json` and `assets/`, never `store/`.
+
+```sh
+v=$(jq -r .version plugin.json)
+mkdir -p dist && rm -f dist/remember-me-$v.zip
+zip -q -X -r dist/remember-me-$v.zip plugin.json mcp.json assets -x '*.DS_Store'
+```
+
+The portal checks the limits at upload and lists what fails under Issues: `displayName` and `shortDescription` at most 30 characters, `longDescription` 4,000, `developerName` 80; at most 20 capabilities of 120 characters and 3 default prompts of 128; a category from the dashboard's list; https URLs; exactly 5 positive and 3 negative test cases, each positive one with `tools_triggered` and `expected_behavior`; and a `demo_recording_url` ([store/demo-video.md](store/demo-video.md)).
 
 Keep passwords out of this repository. They go only into the stores' private fields.
