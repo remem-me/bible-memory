@@ -53,6 +53,7 @@
         "logo": "./assets/logo.png"
       },
       "review": {
+        "demo_recording_url": "https://www.youtube.com/watch?v=H5Q_Y5oqw7s",
         "test_cases": {
           "positive": [
             {
