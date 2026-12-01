@@ -74,7 +74,7 @@ Requirements: a verified developer identity (individual verification; see doc#30
    - URL `https://auth.remem.me/mcp`, authentication OAuth. ChatGPT picks CIMD from our metadata, so there is no client to register.
    - Domain verification: copy the token the portal shows, set it as `OPENAI_APPS_CHALLENGE` on the auth.remem.me site, restart the site, and check `https://auth.remem.me/.well-known/openai-apps-challenge`. This needs the rm_replication change from the M2 branch to be deployed.
    - Sign in with the OpenAI reviewer account, then check the tool scan for findings.
-3. **Review details.** The test cases come from plugin.json. Enter the credentials and instructions from [reviewer-accounts.md](reviewer-accounts.md#instructions-for-the-reviewers) with the OpenAI account. Add the video URL ([demo-video.md](demo-video.md)), either here or as `review.demo_recording_url` in plugin.json.
+3. **Review details.** The test cases come from plugin.json. Enter the credentials and instructions from [reviewer-accounts.md](reviewer-accounts.md#instructions-for-the-reviewers) with the OpenAI account. The video URL ([demo-video.md](demo-video.md)) goes into plugin.json as `review.demo_recording_url`; the submit dialog has no field for it, so paste it into its "Additional Submission Context" note too.
 4. **Submit for review** and confirm the attestations. Feedback comes by email.
 5. **Publish** once approved. `publication.countries` is `[]`, which means no country restriction; check the country setting in the dashboard after the upload.
 
