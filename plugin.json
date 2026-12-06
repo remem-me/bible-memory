@@ -66,7 +66,7 @@
               "description": "Review the verses that are due",
               "prompt": "Quiz me on the Bible verses that are due today.",
               "tools_triggered": "get_review_queue, record_review",
-              "expected_behavior": "Asks for one due verse at a time by its reference and waits for the answer. A correct recitation is saved as remembered; otherwise the assistant says what differed and asks whether to save it as remembered or forgotten, or skip it. Each answer is saved with record_review as it is given, as the app saves it."
+              "expected_behavior": "Asks for one due verse at a time by its reference and waits for the answer. A correct recitation is saved as remembered; otherwise the assistant says what differed and asks: remembered or forgotten? Each answer is saved with record_review as it is given, as the app saves it."
             },
             {
               "description": "Read today's passages from the reading plan",
