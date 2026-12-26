@@ -6,7 +6,7 @@ You need a Remember Me account. You can create one for free from the sign-in pag
 
 ## Connect your assistant
 
-In Claude, add [Remember Me – Bible Memory](https://claude.ai/directory/remember-me-bible-memory) from the connector directory. In ChatGPT or Grok, add `https://auth.remem.me/mcp` as a connector. Then sign in with your Remember Me account. Step by step: [Connect an AI Assistant](https://www.remem.me/docs/mcp/).
+In Claude, add [Remember Me – Bible Memory](https://claude.ai/directory/remember-me-bible-memory) from the connector directory. In ChatGPT, install [Remember Me – Bible Memory](https://chatgpt.com/plugins/plugin_asdk_app_6ac7e0b3c078819193a87d6a49cf9797) from the plugin directory. In Grok, add `https://auth.remem.me/mcp` as a connector. Then sign in with your Remember Me account. Step by step: [Connect an AI Assistant](https://www.remem.me/docs/mcp/).
 
 ## Install the skill
 
@@ -35,7 +35,7 @@ The plugin connects your assistant to the Remember Me server at `https://auth.re
 
 How Remember Me handles this data is described in the [privacy policy](https://www.remem.me/docs/privacy/), under *If you connect an AI assistant*. The [terms of use](https://www.remem.me/docs/terms/) apply.
 
-The plugin runs no code of its own. The other files in this repository, such as the listing texts and the build script for the ChatGPT package, are for maintaining the listings and are never run by the plugin.
+The plugin runs no code of its own. The other files in this repository, such as the listing texts and the ChatGPT package, are for maintaining the listings; the plugin doesn't use them.
 
 ## Help
 
