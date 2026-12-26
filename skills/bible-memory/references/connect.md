@@ -14,7 +14,7 @@ Both use the streamable HTTP transport.
 Tell the user what to do; you can't add a connector yourself.
 
 - **Claude:** open Remember Me – Bible Memory in Claude's connector directory, https://claude.ai/directory/remember-me-bible-memory (or Customize → Connectors → +, search for "Remember Me"), and choose Connect. It works on every Claude plan; once added on the web, it also works in the mobile app and in voice mode. Users who added `https://auth.remem.me/mcp` as a custom connector before can remove that one.
-- **ChatGPT:** Settings → Security and login → turn on Developer mode, then Settings → Plugins → +, address `https://auth.remem.me/mcp`. Leave the client ID and secret empty.
+- **ChatGPT:** open Remember Me – Bible Memory in ChatGPT's plugin directory, https://chatgpt.com/plugins/plugin_asdk_app_6ac7e0b3c078819193a87d6a49cf9797 (or chatgpt.com/plugins, search for "Remember Me"), choose Install plugin and sign in. It works in text mode; voice mode doesn't support this kind of connection yet.
 - **Grok:** grok.com/connectors → New Connector → Custom, address `https://auth.remem.me/mcp`.
 - **Claude Code:** install the plugin, which brings the server along:
   ```
