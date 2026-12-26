@@ -35,7 +35,7 @@ The plugin connects your assistant to the Remember Me server at `https://auth.re
 
 How Remember Me handles this data is described in the [privacy policy](https://www.remem.me/docs/privacy/), under *If you connect an AI assistant*. The [terms of use](https://www.remem.me/docs/terms/) apply.
 
-The plugin runs no code of its own. The other files in this repository, such as the listing texts and the build script for the ChatGPT package, are for maintaining the listings and are never run by the plugin.
+The plugin runs no code of its own. The other files in this repository, such as the listing texts and the ChatGPT package, are for maintaining the listings; the plugin doesn't use them.
 
 ## Help
 
