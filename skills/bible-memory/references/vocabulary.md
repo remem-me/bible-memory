@@ -6,7 +6,7 @@ Remember Me's own words in each language of the app, copied from the app. Use th
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | ar | جديدة | مستحقة | محفوظة | تذكرت | نسيت | التصنيفات | اكتشف | اشتراك | سلة المحذوفات | سلسلة #1 يوم | بداية السلسلة |
 | bg | Нови | Ненаучени | Запомнени | Запомнени | Забравени | Тагове | Открий | Абониране | Кошче | #1-дневна серия | Серия започната |
-| cs | Nové | Splatný | Známý | Pamatováno | Zapomenuto | Štítky | Objevovat | Přihlásit se k odběru | Odpadkový koš | #1denní série | Streak zahájen |
+| cs | Nové | K opakování | Známý | Pamatováno | Zapomenuto | Štítky | Objevovat | Přihlásit se k odběru | Odpadkový koš | #1denní série | Streak zahájen |
 | de | neu | fällig | erinnert | Erinnert | Vergessen | Schlagworte | Entdecken | Abonnieren | Papierkorb | #1-Tage-Serie | Serie gestartet |
 | en | New | Due | Known | Remembered | Forgotten | Labels | Discover | Subscribe | Waste bin | #1-day streak | Streak started |
 | es | Nuevo | Pendiente | Memorizado | Recordado | Olvidado | Etiquetas | Descubrir | Suscribirse | Papelera | Racha de #1 días | Racha iniciada |
@@ -18,10 +18,10 @@ Remember Me's own words in each language of the app, copied from the app. Use th
 | ko | 새로운 | 예정된 | 암기된 | 기억됨 | 잊어버림 | 태그 | 둘러보기 | 구독하기 | 휴지통 | #1일 연속 | 연속 시작 |
 | nb | Ny | Forfaller | Kjent | Husk | Glemt | Etiketter | Oppdag | Abonner | Papirkurv | #1-dagers rekke | Streak startet |
 | nl | Nieuw | Actueel | Bekend | Herinnerde | Vergeten | Labels | Ontdekken | Abonneren | Afvalbak | #1-daagse reeks | Streak gestart |
-| pl | Nowy | Należy | Znany | Zapamiętane | Zapomniane | Etykiety | Odkrywaj | Subskrybuj | Kosz na śmieci | Seria #1 dni | Seria rozpoczęta |
+| pl | Nowy | Do powtórki | Znany | Zapamiętane | Zapomniane | Etykiety | Odkrywaj | Subskrybuj | Kosz na śmieci | Seria #1 dni | Seria rozpoczęta |
 | pt | Novo | Pendente | Conhecido | Lembrado | Esquecido | Etiquetas | Descobrir | Inscrever-se | Caixote do lixo | Série de #1 dias | Série iniciada |
 | ro | Nou | De repetat | Cunoscut | Reținut | Uitat | Etichete | Descoperă | Abonați-vă | Coș de gunoi | Seria de #1 zile | Seria începută |
-| ru | Новые | Должные | Запомненные | Запомнено | Забыто | Метки | Обзор | Подписаться | Корзина | Серия из #1 дней | Серия начата |
+| ru | Новые | К повторению | Запомненные | Запомнено | Забыто | Метки | Обзор | Подписаться | Корзина | Серия из #1 дней | Серия начата |
 | sv | Ny | Förfaller | Känt | Ihågkommet | Glömt | Taggar | Upptäck | Prenumerera | Papperskorg | #1-dagars svit | Svit startad |
 | uk | Новий | Вчити | Знаю | Згадав | Забув | Ярлики | Огляд | Підписатися | сміттєвий кошик | Серія з #1 днів | Серію розпочато |
 | ur | نیا | دہرائی | حفظ شدہ | یاد آیا | بھول گیا | ٹیگز | دریافت | سبسکرائب کریں | ردی کی ٹوکری | #1 دن کا سلسلہ | سلسلہ شروع ہوا |
