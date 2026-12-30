@@ -5,7 +5,7 @@ Remember Me's own words in each language of the app, copied from the app. Use th
 | Language | New | Due | Known | Remembered | Forgotten | Labels | Discover | Subscribe | Waste bin | Streak | Streak started |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | ar | جديدة | مستحقة | محفوظة | تذكرت | نسيت | التصنيفات | اكتشف | اشتراك | سلة المحذوفات | سلسلة #1 يوم | بداية السلسلة |
-| bg | Нови | Ненаучени | Запомнени | Запомнени | Забравени | Тагове | Открий | Абониране | Кошче | #1-дневна серия | Серия започната |
+| bg | Нови | Ненаучени | Запомнени | Запомнени | Забравени | Етикети | Открий | Абониране | Кошче | #1-дневна серия | Серия започната |
 | cs | Nové | K opakování | Známý | Pamatováno | Zapomenuto | Štítky | Objevovat | Přihlásit se k odběru | Odpadkový koš | #1denní série | Série zahájena |
 | de | neu | fällig | erinnert | Erinnert | Vergessen | Schlagworte | Entdecken | Abonnieren | Papierkorb | #1-Tage-Serie | Serie gestartet |
 | en | New | Due | Known | Remembered | Forgotten | Labels | Discover | Subscribe | Waste bin | #1-day streak | Streak started |
@@ -23,8 +23,8 @@ Remember Me's own words in each language of the app, copied from the app. Use th
 | ro | Nou | De repetat | Cunoscut | Reținut | Uitat | Etichete | Descoperă | Abonați-vă | Coș de gunoi | Seria de #1 zile | Seria începută |
 | ru | Новые | К повторению | Запомненные | Запомнено | Забыто | Метки | Обзор | Подписаться | Корзина | Серия из #1 дней | Серия начата |
 | sv | Ny | Förfaller | Känt | Ihågkommet | Glömt | Taggar | Upptäck | Prenumerera | Papperskorg | #1-dagars svit | Svit startad |
-| uk | Новий | Вчити | Знаю | Згадав | Забув | Ярлики | Огляд | Підписатися | сміттєвий кошик | Серія з #1 днів | Серію розпочато |
-| ur | نیا | دہرائی | حفظ شدہ | یاد آیا | بھول گیا | ٹیگز | دریافت | سبسکرائب کریں | ردی کی ٹوکری | #1 دن کا سلسلہ | سلسلہ شروع ہوا |
+| uk | Новий | Вчити | Знаю | Згадав | Забув | Мітки | Огляд | Підписатися | сміттєвий кошик | Серія з #1 днів | Серію розпочато |
+| ur | نیا | دہرائی | حفظ شدہ | یاد آیا | بھول گیا | لیبل | دریافت | سبسکرائب کریں | ردی کی ٹوکری | #1 دن کا سلسلہ | سلسلہ شروع ہوا |
 | zh-Hans | 新 | 到期 | 已知的 | 记住了 | 忘记了 | 标签 | 发现 | 订阅 | 垃圾箱 | 连续复习#1天 | 连续记录已开始 |
 | zh-Hant | 新 | 到期 | 已知的 | 記住了 | 忘記了 | 標籤 | 發現 | 訂閱 | 垃圾箱 | 連續複習#1天 | 連續記錄已開始 |
 
